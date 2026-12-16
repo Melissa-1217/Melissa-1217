@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="66" viewBox="0 0 416 66">
+<rect x="1" y="1" width="414" height="64" rx="7" fill="#39271e" stroke="#bf9863" stroke-width="2"/>
+<path fill="#efdab8" d="M12 1H55V56L33.5 47L12 56Z"/>
+<text x="33.5" y="33" font-family="Georgia,serif" font-weight="bold" font-size="21" text-anchor="middle" fill="#493221">03</text>
+<text x="70" y="28" font-family="Georgia,serif" font-size="21" font-weight="bold" fill="#fff0d4">Una Manito</text>
+<text x="71" y="50" font-family="Arial,sans-serif" font-size="15" fill="#e8c799">Neighborhood help · UTP Hackathon</text></svg>

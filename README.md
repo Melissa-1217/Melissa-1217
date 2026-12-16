@@ -29,9 +29,9 @@ I like tracing what happens between clicking a button and saving a record. That�
 *Select a project title to collapse or expand its details.*
 
 <details open>
-<summary><b>01 &nbsp; MenúRentable AQP</b> &nbsp; · &nbsp; Restaurant demand forecasting</summary>
+<summary><picture><img src="./assets/folio/project-01.svg" alt="01 · MenúRentable AQP — Restaurant demand forecasting" width="416"></picture></summary>
 
-**Python · SQLite · CSV**
+`Python` `SQLite` `CSV`
 
 How many portions should a restaurant prepare tomorrow? I built a tool that uses past sales to estimate demand and exports CSV reports comparing planned portions, sales and leftovers.
 
@@ -40,9 +40,9 @@ How many portions should a restaurant prepare tomorrow? I built a tool that uses
 </details>
 
 <details open>
-<summary><b>02 &nbsp; Backus</b> &nbsp; · &nbsp; Supply orders for local shops</summary>
+<summary><picture><img src="./assets/folio/project-02.svg" alt="02 · Backus — Supply orders for local shops" width="416"></picture></summary>
 
-**Java · Spring Boot · PostgreSQL**
+`Java` `Spring Boot` `PostgreSQL`
 
 For this university project, I implemented order validation and administrative features. I also added product images so shopkeepers could compare package sizes before ordering.
 
@@ -51,9 +51,9 @@ For this university project, I implemented order validation and administrative f
 </details>
 
 <details open>
-<summary><b>03 &nbsp; Una Manito</b> &nbsp; · &nbsp; Neighborhood help · UTP Hackathon</summary>
+<summary><picture><img src="./assets/folio/project-03.svg" alt="03 · Una Manito — Neighborhood help · UTP Hackathon" width="416"></picture></summary>
 
-**Product & communication · Winners32**
+`Product & communication` `Winners32`
 
 I worked on product and communication with team Winners32. Our app helps neighbors find recommended local services, ask for help and coordinate during emergencies.
 
@@ -62,9 +62,9 @@ I worked on product and communication with team Winners32. Our app helps neighbo
 </details>
 
 <details open>
-<summary><b>04 &nbsp; University Schedule Generator</b> &nbsp; · &nbsp; Course scheduling</summary>
+<summary><picture><img src="./assets/folio/project-04.svg" alt="04 · University Schedule Generator — Course scheduling" width="416"></picture></summary>
 
-**Spring Boot · Thymeleaf · MySQL**
+`Spring Boot` `Thymeleaf` `MySQL`
 
 I built the faculty module from the database tables to the web forms, added test data and worked on course availability and scheduling rules.
 
