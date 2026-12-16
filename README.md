@@ -4,13 +4,15 @@
 </picture>
 
 <p align="center">
-  <a href="#projects"><img src="./assets/folio/projects.svg" alt="Projects" height="38"></a> 
-  <a href="#toolbox"><img src="./assets/folio/toolbox.svg" alt="Toolbox" height="38"></a> 
-  <a href="#notebook"><img src="./assets/folio/notebook.svg" alt="Notebook" height="38"></a> 
+  <a href="#start-projects"><img src="./assets/folio/projects.svg" alt="Projects" height="38"></a>
+  <a href="#start-toolbox"><img src="./assets/folio/toolbox.svg" alt="Toolbox" height="38"></a>
+  <a href="#start-notebook"><img src="./assets/folio/notebook.svg" alt="Notebook" height="38"></a>
   <a href="https://www.linkedin.com/in/melissa-montes-acero/"><img src="./assets/folio/linkedin.svg" alt="LinkedIn" height="38"></a>
 </p>
 
-<a name="hello"></a>
+<a name="start-hello"></a>
+
+<p align="center"><img src="./assets/folio/divider.svg" width="260" height="60" alt=""></p>
 
 ## <img src="./assets/folio/chapter-hello.svg" alt="Hello" width="290">
 
@@ -18,52 +20,54 @@ I’m Melissa, an eighth-semester **Systems and Computer Engineering** student a
 
 I like tracing what happens between clicking a button and saving a record. That’s what got me into Java and Spring Boot. I also work on web interfaces and database design.
 
-<a name="projects"></a>
+<a name="start-projects"></a>
+
+<p align="center"><img src="./assets/folio/divider.svg" width="260" height="60" alt=""></p>
 
 ## <img src="./assets/folio/chapter-projects.svg" alt="Projects" width="290">
 
-*Open a project to see my contribution and explore the code.*
+*Select a project title to collapse or expand its details.*
 
 <details open>
 <summary><b>01 &nbsp; MenúRentable AQP</b> &nbsp; · &nbsp; Restaurant demand forecasting</summary>
 
-> **Python · SQLite · CSV**
->
-> How many portions should a restaurant prepare tomorrow? I built a tool that uses past sales to estimate demand and exports CSV reports comparing planned portions, sales and leftovers.
->
+**Python · SQLite · CSV**
+
+How many portions should a restaurant prepare tomorrow? I built a tool that uses past sales to estimate demand and exports CSV reports comparing planned portions, sales and leftovers.
+
 <a href="https://github.com/Melissa-1217/menurentable-aqp"><img src="./assets/folio/view-repository.svg" alt="View repository" height="28"></a>
 
 </details>
 
-<details>
+<details open>
 <summary><b>02 &nbsp; Backus</b> &nbsp; · &nbsp; Supply orders for local shops</summary>
 
-> **Java · Spring Boot · PostgreSQL**
->
-> For this university project, I implemented order validation and administrative features. I also added product images so shopkeepers could compare package sizes before ordering.
->
+**Java · Spring Boot · PostgreSQL**
+
+For this university project, I implemented order validation and administrative features. I also added product images so shopkeepers could compare package sizes before ordering.
+
 <a href="https://github.com/Melissa-1217/backus-abastecimiento"><img src="./assets/folio/view-repository.svg" alt="View repository" height="28"></a>
 
 </details>
 
-<details>
+<details open>
 <summary><b>03 &nbsp; Una Manito</b> &nbsp; · &nbsp; Neighborhood help · UTP Hackathon</summary>
 
-> **Product & communication · Winners32**
->
-> I worked on product and communication with team Winners32. Our app helps neighbors find recommended local services, ask for help and coordinate during emergencies.
->
+**Product & communication · Winners32**
+
+I worked on product and communication with team Winners32. Our app helps neighbors find recommended local services, ask for help and coordinate during emergencies.
+
 <a href="https://github.com/Melissa-1217/una-manito-app"><img src="./assets/folio/view-repository.svg" alt="View repository" height="28"></a> &nbsp; · &nbsp; <a href="https://una-manito-app.vercel.app/"><img src="./assets/folio/try-the-app.svg" alt="Try the app" height="28"></a>
 
 </details>
 
-<details>
+<details open>
 <summary><b>04 &nbsp; University Schedule Generator</b> &nbsp; · &nbsp; Course scheduling</summary>
 
-> **Spring Boot · Thymeleaf · MySQL**
->
-> I built the faculty module from the database tables to the web forms, added test data and worked on course availability and scheduling rules.
->
+**Spring Boot · Thymeleaf · MySQL**
+
+I built the faculty module from the database tables to the web forms, added test data and worked on course availability and scheduling rules.
+
 <a href="https://github.com/EdwinHYucra/Generacion_de_Horarios"><img src="./assets/folio/view-repository.svg" alt="View repository" height="28"></a>
 
 </details>
@@ -80,7 +84,9 @@ I like tracing what happens between clicking a button and saving a record. That�
 
 </details>
 
-<a name="toolbox"></a>
+<a name="start-toolbox"></a>
+
+<p align="center"><img src="./assets/folio/divider.svg" width="260" height="60" alt=""></p>
 
 ## <img src="./assets/folio/chapter-toolbox.svg" alt="Toolbox" width="290">
 
@@ -102,7 +108,9 @@ I like tracing what happens between clicking a button and saving a record. That�
 
 </details>
 
-<a name="notebook"></a>
+<a name="start-notebook"></a>
+
+<p align="center"><img src="./assets/folio/divider.svg" width="260" height="60" alt=""></p>
 
 ## <img src="./assets/folio/chapter-notebook.svg" alt="Notebook" width="290">
 
@@ -119,4 +127,4 @@ I completed Python Essentials 1 and 2 at Cisco Networking Academy, along with in
 
 ---
 
-<p align="center"><a href="#hello"><img src="./assets/folio/back-to-intro.svg" alt="Back to intro" height="38"></a>  <a href="https://github.com/Melissa-1217?tab=repositories"><img src="./assets/folio/all-repositories.svg" alt="All repositories" height="38"></a></p>
+<p align="center"><a href="#start-hello"><img src="./assets/folio/back-to-intro.svg" alt="Back to intro" height="38"></a>  <a href="https://github.com/Melissa-1217?tab=repositories"><img src="./assets/folio/all-repositories.svg" alt="All repositories" height="38"></a></p>
