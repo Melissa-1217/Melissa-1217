@@ -75,11 +75,16 @@ I built the faculty module from the database tables to the web forms, added test
 <details>
 <summary><b>More projects and contributions</b></summary>
 
-<p><strong>ParkUTP</strong>&nbsp;<a href="https://github.com/serchiove/parkutp-proyweb" title="Open ParkUTP"><img src="./assets/folio/delicate-link.svg" alt="Open ParkUTP" width="16" height="14"></a><br>Built tools to manage parking locations with Java, JDBC and PostgreSQL. Updated JSP forms and documented API requests in Postman.</p>
-<p><strong>VITTA</strong>&nbsp;<a href="https://github.com/Melissa-1217/VITTA-MVP" title="Open VITTA"><img src="./assets/folio/delicate-link.svg" alt="Open VITTA" width="16" height="14"></a> &nbsp;·&nbsp; <em>Live demo</em>&nbsp;<a href="https://edwinhyucra.github.io/Vitta/" title="Open Live demo"><img src="./assets/folio/delicate-link.svg" alt="Open Live demo" width="16" height="14"></a><br>Integrated the catalog, cart, checkout summary and order history for a storefront prototype.</p>
-<p><strong>Python Report Generator</strong>&nbsp;<a href="https://github.com/serchiove/python-report-generator" title="Open Python Report Generator"><img src="./assets/folio/delicate-link.svg" alt="Open Python Report Generator" width="16" height="14"></a><br>Developed the reporting module for a team data-processing project.</p>
+<p><strong>ParkUTP</strong>&nbsp;<a href="https://github.com/serchiove/parkutp-proyweb" title="Open ParkUTP"><img src="./assets/folio/chain.svg" alt="Open ParkUTP" width="16" height="14"></a><br>Built tools to manage parking locations with Java, JDBC and PostgreSQL. Updated JSP forms and documented API requests in Postman.</p>
+<img src='./assets/folio/hairline.svg' width='100%' height='1' alt=''>
+<p><strong>VITTA</strong>&nbsp;<a href="https://github.com/Melissa-1217/VITTA-MVP" title="Open VITTA"><img src="./assets/folio/chain.svg" alt="Open VITTA" width="16" height="14"></a> &nbsp;·&nbsp; <em>Live demo</em>&nbsp;<a href="https://edwinhyucra.github.io/Vitta/" title="Open Live demo"><img src="./assets/folio/chain.svg" alt="Open Live demo" width="16" height="14"></a><br>Integrated the catalog, cart, checkout summary and order history for a storefront prototype.</p>
+<img src='./assets/folio/hairline.svg' width='100%' height='1' alt=''>
+<p><strong>Python Report Generator</strong>&nbsp;<a href="https://github.com/serchiove/python-report-generator" title="Open Python Report Generator"><img src="./assets/folio/chain.svg" alt="Open Python Report Generator" width="16" height="14"></a><br>Developed the reporting module for a team data-processing project.</p>
+<img src='./assets/folio/hairline.svg' width='100%' height='1' alt=''>
 <p><strong>Free Kick Simulator</strong><br>Built the main menu, adjusted gameplay and fixed bugs in React and Vite.</p>
-<p><strong>Library Management System</strong>&nbsp;<a href="https://github.com/Melissa-1217/Sistema_de_Biblioteca" title="Open Library Management System"><img src="./assets/folio/delicate-link.svg" alt="Open Library Management System" width="16" height="14"></a><br>Used Java classes to manage users, loans and returns.</p>
+<img src='./assets/folio/hairline.svg' width='100%' height='1' alt=''>
+<p><strong>Library Management System</strong>&nbsp;<a href="https://github.com/Melissa-1217/Sistema_de_Biblioteca" title="Open Library Management System"><img src="./assets/folio/chain.svg" alt="Open Library Management System" width="16" height="14"></a><br>Used Java classes to manage users, loans and returns.</p>
+<img src='./assets/folio/hairline.svg' width='100%' height='1' alt=''>
 <p><strong>Velcar</strong><br>Helped write the report and documentation for a private B2B inventory and sales platform.</p>
 
 </details>
