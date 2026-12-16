@@ -29,7 +29,7 @@ I like tracing what happens between clicking a button and saving a record. That�
 *Select a project title to collapse or expand its details.*
 
 <details open>
-<summary><picture><img src="./assets/folio/project-01.svg" alt="01 · MenúRentable AQP — Restaurant demand forecasting" width="416"></picture></summary>
+<summary><picture><img src="./assets/folio/project-01.svg" alt="01" width="26" height="16"></picture> &nbsp;<b>MenúRentable AQP</b> · Restaurant demand forecasting</summary>
 
 `Python` `SQLite` `CSV`
 
@@ -40,7 +40,7 @@ How many portions should a restaurant prepare tomorrow? I built a tool that uses
 </details>
 
 <details open>
-<summary><picture><img src="./assets/folio/project-02.svg" alt="02 · Backus — Supply orders for local shops" width="416"></picture></summary>
+<summary><picture><img src="./assets/folio/project-02.svg" alt="02" width="26" height="16"></picture> &nbsp;<b>Backus</b> · Supply orders for local shops</summary>
 
 `Java` `Spring Boot` `PostgreSQL`
 
@@ -51,7 +51,7 @@ For this university project, I implemented order validation and administrative f
 </details>
 
 <details open>
-<summary><picture><img src="./assets/folio/project-03.svg" alt="03 · Una Manito — Neighborhood help · UTP Hackathon" width="416"></picture></summary>
+<summary><picture><img src="./assets/folio/project-03.svg" alt="03" width="26" height="16"></picture> &nbsp;<b>Una Manito</b> · Neighborhood help · UTP Hackathon</summary>
 
 `Product & communication` `Winners32`
 
@@ -62,7 +62,7 @@ I worked on product and communication with team Winners32. Our app helps neighbo
 </details>
 
 <details open>
-<summary><picture><img src="./assets/folio/project-04.svg" alt="04 · University Schedule Generator — Course scheduling" width="416"></picture></summary>
+<summary><picture><img src="./assets/folio/project-04.svg" alt="04" width="26" height="16"></picture> &nbsp;<b>University Schedule Generator</b> · Course scheduling</summary>
 
 `Spring Boot` `Thymeleaf` `MySQL`
 

@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="416" height="66" viewBox="0 0 416 66">
-<rect x="1" y="1" width="414" height="64" rx="7" fill="#39271e" stroke="#bf9863" stroke-width="2"/>
-<path fill="#efdab8" d="M12 1H55V56L33.5 47L12 56Z"/>
-<text x="33.5" y="33" font-family="Georgia,serif" font-weight="bold" font-size="21" text-anchor="middle" fill="#493221">02</text>
-<text x="70" y="28" font-family="Georgia,serif" font-size="21" font-weight="bold" fill="#fff0d4">Backus</text>
-<text x="71" y="50" font-family="Arial,sans-serif" font-size="15" fill="#e8c799">Supply orders for local shops</text></svg>
+<svg xmlns='http://www.w3.org/2000/svg' width='26' height='16' viewBox='0 0 26 16'><rect width='26' height='16' rx='4' fill='#e4c99e'/><text x='13' y='12' text-anchor='middle' font-family='Georgia,serif' font-size='12' font-weight='bold' fill='#492f20'>02</text></svg>
