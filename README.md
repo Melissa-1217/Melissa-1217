@@ -26,49 +26,41 @@ I like tracing what happens between clicking a button and saving a record. That�
 
 ## <img src="./assets/folio/chapter-projects.svg" alt="Projects" width="290">
 
-*Select a project title to collapse or expand its details.*
+*Select a title for details, or use the link beside it to explore the code or demo.*
 
 <details open>
-<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<em>MenúRentable AQP</em> &nbsp;·&nbsp; Menu planning for local restaurants</summary>
+<summary><strong>MenúRentable AQP</strong> &nbsp;·&nbsp; <a href="https://github.com/GeoJJ/menu-rentable-aqp" title="MenúRentable AQP — Source code"><picture><img src="./assets/folio/source-inline.svg" alt="Source code" height="16"></picture></a></summary>
 
-`React` `Python` `FastAPI` `PostgreSQL`
+*Menu planning for local restaurants* &nbsp; `React` `Python` `FastAPI` `PostgreSQL`
 
 Our team built a menu planning tool for small restaurants in Arequipa. I improved the recipe book and added the option to register ingredients.
 
-<a href="https://github.com/GeoJJ/menu-rentable-aqp"><img src="./assets/folio/view-repository.svg" alt="View repository" height="28"></a>
-
 </details>
 
 <details open>
-<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<em>Backus</em> &nbsp;·&nbsp; Supply orders for local shops</summary>
+<summary><strong>Backus</strong> &nbsp;·&nbsp; <a href="https://github.com/Melissa-1217/backus-abastecimiento" title="Backus — Source code"><picture><img src="./assets/folio/source-inline.svg" alt="Source code" height="16"></picture></a></summary>
 
-`Java` `Spring Boot` `PostgreSQL`
+*Supply orders for local shops* &nbsp; `Java` `Spring Boot` `PostgreSQL`
 
 For this university project, I implemented order validation and administrative features. I also added product images so shopkeepers could compare package sizes before ordering.
 
-<a href="https://github.com/Melissa-1217/backus-abastecimiento"><img src="./assets/folio/view-repository.svg" alt="View repository" height="28"></a>
-
 </details>
 
 <details open>
-<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<em>Una Manito</em> &nbsp;·&nbsp; Neighborhood help · UTP Hackathon</summary>
+<summary><strong>Una Manito</strong> &nbsp;·&nbsp; <a href="https://una-manito-app.vercel.app/" title="Una Manito — Live demo"><picture><img src="./assets/folio/demo-inline.svg" alt="Live demo" height="16"></picture></a></summary>
 
-`Product & communication` `Winners32`
+*Neighborhood help · UTP Hackathon* &nbsp; `Product & communication` `Winners32`
 
 I worked on product and communication with team Winners32. Our app helps neighbors find recommended local services, ask for help and coordinate during emergencies.
 
-<a href="https://github.com/Melissa-1217/una-manito-app"><img src="./assets/folio/view-repository.svg" alt="View repository" height="28"></a> &nbsp; · &nbsp; <a href="https://una-manito-app.vercel.app/"><img src="./assets/folio/try-the-app.svg" alt="Try the app" height="28"></a>
-
 </details>
 
 <details open>
-<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<em>University Schedule Generator</em> &nbsp;·&nbsp; Course scheduling</summary>
+<summary><strong>University Schedule Generator</strong> &nbsp;·&nbsp; <a href="https://github.com/EdwinHYucra/Generacion_de_Horarios" title="University Schedule Generator — Source code"><picture><img src="./assets/folio/source-inline.svg" alt="Source code" height="16"></picture></a></summary>
 
-`Spring Boot` `Thymeleaf` `MySQL`
+*Course scheduling* &nbsp; `Spring Boot` `Thymeleaf` `MySQL`
 
 I built the faculty module from the database tables to the web forms, added test data and worked on course availability and scheduling rules.
-
-<a href="https://github.com/EdwinHYucra/Generacion_de_Horarios"><img src="./assets/folio/view-repository.svg" alt="View repository" height="28"></a>
 
 </details>
 
