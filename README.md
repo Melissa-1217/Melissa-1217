@@ -1,207 +1,114 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/espresso.svg">
+  <img src="./assets/parchment.svg" width="100%" alt="Melissa Montes · Arequipa, Peru · Java, Python and web development">
+</picture>
 
-<div align="center">
+<p align="center">
+  <a href="#projects"><b>Projects</b></a> &nbsp; ✦ &nbsp;
+  <a href="#toolbox"><b>Toolbox</b></a> &nbsp; ✦ &nbsp;
+  <a href="#notebook"><b>Notebook</b></a> &nbsp; ✦ &nbsp;
+  <a href="https://www.linkedin.com/in/melissa-montes-acero/"><b>LinkedIn ↗</b></a>
+</p>
 
-<img src="./assets/banner.png" width="100%" alt="Melissa's Digital Atelier">
+## Hello
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1200&color=C9A97A&center=true&vCenter=true&width=600&height=55&lines=Hello%2C+I'm+Melissa!;Software+Engineering+Student;Exploring+Backend+Development;Learning+and+Building+Every+Day" alt="Animated introduction">
+I’m Melissa, an eighth-semester **Systems and Computer Engineering** student at Universidad Tecnológica del Perú. I’m looking for an **IT internship in Arequipa**.
 
-</div>
+I like tracing what happens between clicking a button and saving a record. That’s what got me into Java and Spring Boot. I also work on web interfaces and database design.
 
----
+## Projects
 
+*Open a project to see my contribution and explore the code.*
 
-## About Me
+<details open>
+<summary><b>01 &nbsp; MenúRentable AQP</b> &nbsp; · &nbsp; Restaurant demand forecasting</summary>
 
-<img align="right" src="./assets/melissa-gatito-animado.gif" width="290" alt="Sleeping vintage cat">
-
-Hi! I'm Melissa, a Software Engineering student with a strong interest in **backend development** and a growing focus on **Java**.
-
-I enjoy learning how systems work behind the scenes, solving programming problems, and building meaningful projects through teamwork.
-
-I've worked with frontend, backend, databases, and Linux environments such as Ubuntu and CentOS.
-
-My GitHub is a personal archive of everything I'm learning and building.
-
-<br clear="both">
-
----
-
-
-## Skills & Technologies
-
-### Languages
-![Java](https://img.shields.io/badge/Java-C9A97A?style=for-the-badge&logo=openjdk&logoColor=1B1B1B)
-![JavaScript](https://img.shields.io/badge/JavaScript-C9A97A?style=for-the-badge&logo=javascript&logoColor=1B1B1B)
-![Python](https://img.shields.io/badge/Python-C9A97A?style=for-the-badge&logo=python&logoColor=1B1B1B)
-![HTML5](https://img.shields.io/badge/HTML5-C9A97A?style=for-the-badge&logo=html5&logoColor=1B1B1B)
-
-### Frameworks & Web Development
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-BD9871?style=for-the-badge&logo=springboot&logoColor=1B1B1B)
-![Angular](https://img.shields.io/badge/Angular-BD9871?style=for-the-badge&logo=angular&logoColor=1B1B1B)
-![React](https://img.shields.io/badge/React-BD9871?style=for-the-badge&logo=react&logoColor=1B1B1B)
-![Node.js](https://img.shields.io/badge/Node.js-BD9871?style=for-the-badge&logo=node.js&logoColor=1B1B1B)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-BD9871?style=for-the-badge&logo=tailwindcss&logoColor=1B1B1B)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-BD9871?style=for-the-badge&logo=bootstrap&logoColor=1B1B1B)
-
-### Databases
-![Oracle](https://img.shields.io/badge/Oracle-AE8862?style=for-the-badge&logo=oracle&logoColor=1B1B1B)
-![MySQL](https://img.shields.io/badge/MySQL-AE8862?style=for-the-badge&logo=mysql&logoColor=1B1B1B)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-AE8862?style=for-the-badge&logo=postgresql&logoColor=1B1B1B)
-![MongoDB](https://img.shields.io/badge/MongoDB-AE8862?style=for-the-badge&logo=mongodb&logoColor=1B1B1B)
-
-### Tools & Environments
-![Git](https://img.shields.io/badge/Git-D9B891?style=for-the-badge&logo=git&logoColor=1B1B1B)
-![GitHub](https://img.shields.io/badge/GitHub-D9B891?style=for-the-badge&logo=github&logoColor=1B1B1B)
-![VS Code](https://img.shields.io/badge/VS_Code-D9B891?style=for-the-badge&logo=visualstudiocode&logoColor=1B1B1B)
-![Linux](https://img.shields.io/badge/Linux-D9B891?style=for-the-badge&logo=linux&logoColor=1B1B1B)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-D9B891?style=for-the-badge&logo=ubuntu&logoColor=1B1B1B)
-![CentOS](https://img.shields.io/badge/CentOS-D9B891?style=for-the-badge&logo=centos&logoColor=1B1B1B)
-
----
-
-
-
-## Project Archive
-
-*A collection of academic projects, collaborative experiences and personal work.*
-
-### 01. ParkUTP — Parking Management Web System
-**Java · PostgreSQL · JDBC · JSP**
-
-Collaborative web application developed for parking management.
-
-**My contributions:**
-- Implemented CRUD operations for parking locations (sedes).
-- Worked with PostgreSQL and JDBC.
-- Adjusted JSP forms and application functionality.
-- Prepared API documentation and Postman evidence.
-
-[View Repository](https://github.com/serchiove/parkutp-proyweb)
-
----
-
-### 02. University Schedule Generator
-**Java · Spring Boot · Thymeleaf · HTML/CSS · MySQL**
-
-Academic system for managing university schedules.
-
-**My contributions:**
-- Developed the faculty module, integrating frontend, backend and database.
-- Created MySQL tables and test records.
-- Built dynamic interfaces with HTML, CSS and Thymeleaf.
-- Implemented backend functionality using Spring Boot.
-- Worked on course availability, scheduling adjustments and database scripts.
-
-[View Repository](https://github.com/EdwinHYucra/Generacion_de_Horarios)
-
----
-
-### 03. Python Report Generator
-**Python**
-
-Collaborative data-processing and reporting project.
-
-**My contribution:**
-- Developed the report generation module.
-
-[View Repository](https://github.com/serchiove/python-report-generator)
-
----
-
-### 04. Free Kick Simulator
-**JavaScript · React · Vite**
-
-Collaborative academic game project.
-
-**My contributions:**
-- Developed the main menu.
-- Made gameplay adjustments.
-- Corrected errors and improved functionality.
-
-[View Repository](https://github.com/Melissa-1217/simulador-tiros-libres)
-
----
-
-### 05. Library Management System
-**Java · OOP · MySQL**
-
-Academic library management project developed using Java and Object-Oriented Programming (OOP), with MySQL database integration.
-
-**Project experience:**
-- Applied object-oriented programming concepts.
-- Developed application functionality using Java.
-- Connected the system to a MySQL database.
-
-[View Repository](https://github.com/Melissa-1217/Sistema_de_Biblioteca)
-
----
-
-### 06. VITTA MVP
-**HTML · CSS · JavaScript**
-
-Collaborative academic web project developed for an Innovation and Digital Transformation course.
-
-VITTA is an online marketplace prototype featuring product promotions, shopping-related sections and a digital storefront.
-
-**Project experience:**
-- Worked with frontend web technologies.
-- Participated in the collaborative development of the prototype.
-- Contributed to an academic web project published through GitHub Pages.
-
-[View Repository](https://github.com/Melissa-1217/VITTA-MVP) · [Live Demo](https://edwinhyucra.github.io/Vitta/)
-
----
-
-### 07. Velcar E-commerce Platform
-**Collaborative academic project**
-
-Inventory management and B2B sales platform for industrial spare parts.
-
-**My participation:**
-- Contributed to the academic report and project documentation.
-
-*Private team repository.*
-
----
-
-<details>
-<summary>More academic exercises and repositories</summary>
-
-- [Tarea Biblioteca](https://github.com/Melissa-1217/Tarea_Biblioteca)
-- [Python Classroom Exercises](https://github.com/Melissa-1217/codigos-python-vistos-en-clase)
-- [Práctica 1](https://github.com/Melissa-1217/Practica1)
-- [Regalo para Pris](https://github.com/Melissa-1217/regalo-para-Pris)
+> **Python · SQLite · CSV**
+>
+> How many portions should a restaurant prepare tomorrow? I built a tool that uses past sales to estimate demand and exports CSV reports comparing planned portions, sales and leftovers.
+>
+> [View repository ↗](https://github.com/Melissa-1217/menurentable-aqp)
 
 </details>
 
+<details>
+<summary><b>02 &nbsp; Backus</b> &nbsp; · &nbsp; Supply orders for local shops</summary>
+
+> **Java · Spring Boot · PostgreSQL**
+>
+> For this university project, I implemented order validation and administrative features. I also added product images so shopkeepers could compare package sizes before ordering.
+>
+> [View repository ↗](https://github.com/Melissa-1217/backus-abastecimiento)
+
+</details>
+
+<details>
+<summary><b>03 &nbsp; Una Manito</b> &nbsp; · &nbsp; Neighborhood help · UTP Hackathon</summary>
+
+> **Product & communication · Winners32**
+>
+> I worked on product and communication with team Winners32. Our app helps neighbors find recommended local services, ask for help and coordinate during emergencies.
+>
+> [View repository ↗](https://github.com/Melissa-1217/una-manito-app) &nbsp; · &nbsp; [Try the app ↗](https://una-manito-app.vercel.app/)
+
+</details>
+
+<details>
+<summary><b>04 &nbsp; University Schedule Generator</b> &nbsp; · &nbsp; Course scheduling</summary>
+
+> **Spring Boot · Thymeleaf · MySQL**
+>
+> I built the faculty module from the database tables to the web forms, added test data and worked on course availability and scheduling rules.
+>
+> [View repository ↗](https://github.com/EdwinHYucra/Generacion_de_Horarios)
+
+</details>
+
+<details>
+<summary><b>More projects and contributions</b></summary>
+
+- **[ParkUTP](https://github.com/serchiove/parkutp-proyweb)** — Built tools to manage parking locations with Java, JDBC and PostgreSQL. Updated JSP forms and documented API requests in Postman.
+- **[VITTA](https://github.com/Melissa-1217/VITTA-MVP)** — Integrated the catalog, cart, checkout summary and order history for a storefront prototype. [Live demo](https://edwinhyucra.github.io/Vitta/)
+- **[Python Report Generator](https://github.com/serchiove/python-report-generator)** — Developed the reporting module for a team data-processing project.
+- **Free Kick Simulator** — Built the main menu, adjusted gameplay and fixed bugs in React and Vite.
+- **[Library Management System](https://github.com/Melissa-1217/Sistema_de_Biblioteca)** — Used Java classes to manage users, loans and returns.
+- **Velcar** — Helped write the report and documentation for a private B2B inventory and sales platform.
+
+</details>
+
+## Toolbox
+
+| Focus | Tools I use |
+| --- | --- |
+| **Code** | `Java` `Python` `SQL` `JavaScript` |
+| **Backend** | `Spring Boot` `JDBC` `Node.js` `Postman` |
+| **Databases** | `PostgreSQL` `MySQL` `SQLite` |
+| **Web** | `HTML` `CSS` `Thymeleaf` `React` |
+
+<details>
+<summary><b>More tools, design and environments</b></summary>
+
+- **Development** · Git, GitHub, Docker, IntelliJ IDEA, VS Code, NetBeans
+- **Web** · Angular, Bootstrap, Tailwind CSS
+- **Databases** · SQL Server, Oracle, MongoDB
+- **Design** · Figma, Canva, Stitch, Lucidchart
+- **Systems** · Windows, Ubuntu, CentOS
+
+</details>
+
+## Notebook
+
+I’m practicing how to split Spring Boot applications into smaller, clearer components and how to model relationships between database tables.
+
+<details>
+<summary><b>Coursework and practice repositories</b></summary>
+
+I completed Python Essentials 1 and 2 at Cisco Networking Academy, along with introductory coursework in cybersecurity, endpoint security, network defense and cyber threat management.
+
+[Python exercises](https://github.com/Melissa-1217/codigos-python-vistos-en-clase) · [Tarea Biblioteca](https://github.com/Melissa-1217/Tarea_Biblioteca) · [Práctica 1](https://github.com/Melissa-1217/Practica1) · [Regalo para Pris](https://github.com/Melissa-1217/regalo-para-Pris)
+
+</details>
 
 ---
 
-
-
-## Currently Learning
-
-- Java and backend development
-- Spring Boot
-- Database-driven applications
-- System design
-- Writing cleaner and more structured code
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Melissa-1217&show_icons=true&hide_border=true&title_color=C9A97A&text_color=EADBC8&icon_color=C9A97A&bg_color=0D1117" />
-
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Melissa-1217&layout=compact&langs_count=10&hide_border=true&title_color=C9A97A&text_color=EADBC8&bg_color=0D1117" alt="Most Used Languages" />
-
-</div>
-
----
-
-<div align="center">
-  <img src="./assets/next-chapter.png" width="100%" alt="The Next Chapter">
-</div>
+<p align="center"><a href="#hello">↑ Back to intro</a> &nbsp; ✦ &nbsp; <a href="https://github.com/Melissa-1217?tab=repositories">All repositories ↗</a></p>
