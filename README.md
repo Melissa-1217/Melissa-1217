@@ -29,13 +29,13 @@ I like tracing what happens between clicking a button and saving a record. That�
 *Select a project title to collapse or expand its details.*
 
 <details open>
-<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<em>MenúRentable AQP</em> &nbsp;·&nbsp; Restaurant demand forecasting</summary>
+<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<em>MenúRentable AQP</em> &nbsp;·&nbsp; Menu planning for local restaurants</summary>
 
-`Python` `SQLite` `CSV`
+`React` `Python` `FastAPI` `PostgreSQL`
 
-How many portions should a restaurant prepare tomorrow? I built a tool that uses past sales to estimate demand and exports CSV reports comparing planned portions, sales and leftovers.
+Our team built a menu planning tool for small restaurants in Arequipa. I improved the recipe book and added the option to register ingredients.
 
-<a href="https://github.com/Melissa-1217/menurentable-aqp"><img src="./assets/folio/view-repository.svg" alt="View repository" height="28"></a>
+<a href="https://github.com/GeoJJ/menu-rentable-aqp"><img src="./assets/folio/view-repository.svg" alt="View repository" height="28"></a>
 
 </details>
 
