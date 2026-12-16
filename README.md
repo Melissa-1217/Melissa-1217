@@ -29,7 +29,7 @@ I like tracing what happens between clicking a button and saving a record. That�
 *Select a project title to collapse or expand its details.*
 
 <details open>
-<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<b>MenúRentable AQP</b> · Restaurant demand forecasting</summary>
+<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<em>MenúRentable AQP</em> &nbsp;·&nbsp; Restaurant demand forecasting</summary>
 
 `Python` `SQLite` `CSV`
 
@@ -40,7 +40,7 @@ How many portions should a restaurant prepare tomorrow? I built a tool that uses
 </details>
 
 <details open>
-<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<b>Backus</b> · Supply orders for local shops</summary>
+<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<em>Backus</em> &nbsp;·&nbsp; Supply orders for local shops</summary>
 
 `Java` `Spring Boot` `PostgreSQL`
 
@@ -51,7 +51,7 @@ For this university project, I implemented order validation and administrative f
 </details>
 
 <details open>
-<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<b>Una Manito</b> · Neighborhood help · UTP Hackathon</summary>
+<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<em>Una Manito</em> &nbsp;·&nbsp; Neighborhood help · UTP Hackathon</summary>
 
 `Product & communication` `Winners32`
 
@@ -62,7 +62,7 @@ I worked on product and communication with team Winners32. Our app helps neighbo
 </details>
 
 <details open>
-<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<b>University Schedule Generator</b> · Course scheduling</summary>
+<summary><picture><img src="./assets/folio/quill-arrow.svg" alt="" width="24" height="12"></picture> &nbsp;<em>University Schedule Generator</em> &nbsp;·&nbsp; Course scheduling</summary>
 
 `Spring Boot` `Thymeleaf` `MySQL`
 
@@ -75,12 +75,12 @@ I built the faculty module from the database tables to the web forms, added test
 <details>
 <summary><b>More projects and contributions</b></summary>
 
-- <a href="https://github.com/serchiove/parkutp-proyweb"><img src="./assets/folio/parkutp.svg" alt="ParkUTP" height="28"></a> — Built tools to manage parking locations with Java, JDBC and PostgreSQL. Updated JSP forms and documented API requests in Postman.
-- <a href="https://github.com/Melissa-1217/VITTA-MVP"><img src="./assets/folio/vitta.svg" alt="VITTA" height="28"></a> — Integrated the catalog, cart, checkout summary and order history for a storefront prototype. <a href="https://edwinhyucra.github.io/Vitta/"><img src="./assets/folio/live-demo.svg" alt="Live demo" height="28"></a>
-- <a href="https://github.com/serchiove/python-report-generator"><img src="./assets/folio/python-report-generator.svg" alt="Python Report Generator" height="28"></a> — Developed the reporting module for a team data-processing project.
-- **Free Kick Simulator** — Built the main menu, adjusted gameplay and fixed bugs in React and Vite.
-- <a href="https://github.com/Melissa-1217/Sistema_de_Biblioteca"><img src="./assets/folio/library-management-system.svg" alt="Library Management System" height="28"></a> — Used Java classes to manage users, loans and returns.
-- **Velcar** — Helped write the report and documentation for a private B2B inventory and sales platform.
+- <em>ParkUTP</em>&nbsp;<a href="https://github.com/serchiove/parkutp-proyweb" title="Open ParkUTP"><img src="./assets/folio/delicate-link.svg" alt="Open ParkUTP" width="16" height="14"></a> — Built tools to manage parking locations with Java, JDBC and PostgreSQL. Updated JSP forms and documented API requests in Postman.
+- <em>VITTA</em>&nbsp;<a href="https://github.com/Melissa-1217/VITTA-MVP" title="Open VITTA"><img src="./assets/folio/delicate-link.svg" alt="Open VITTA" width="16" height="14"></a> — Integrated the catalog, cart, checkout summary and order history for a storefront prototype. <em>Live demo</em>&nbsp;<a href="https://edwinhyucra.github.io/Vitta/" title="Open Live demo"><img src="./assets/folio/delicate-link.svg" alt="Open Live demo" width="16" height="14"></a>
+- <em>Python Report Generator</em>&nbsp;<a href="https://github.com/serchiove/python-report-generator" title="Open Python Report Generator"><img src="./assets/folio/delicate-link.svg" alt="Open Python Report Generator" width="16" height="14"></a> — Developed the reporting module for a team data-processing project.
+- <em>Free Kick Simulator</em> — Built the main menu, adjusted gameplay and fixed bugs in React and Vite.
+- <em>Library Management System</em>&nbsp;<a href="https://github.com/Melissa-1217/Sistema_de_Biblioteca" title="Open Library Management System"><img src="./assets/folio/delicate-link.svg" alt="Open Library Management System" width="16" height="14"></a> — Used Java classes to manage users, loans and returns.
+- <em>Velcar</em> — Helped write the report and documentation for a private B2B inventory and sales platform.
 
 </details>
 
