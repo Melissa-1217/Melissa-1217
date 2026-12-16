@@ -51,7 +51,7 @@ For this university project, I implemented order validation and administrative f
 <img src='./assets/folio/hairline.svg' width='100%' height='1' alt=''>
 
 <details open>
-<summary><strong>Una Manito</strong> &nbsp;·&nbsp; <a href="https://una-manito-app.vercel.app/" title="Una Manito — Live demo"><picture><img src="./assets/folio/demo-inline.svg" alt="Live demo" height="16"></picture></a></summary>
+<summary><strong>Una Manito</strong></summary>
 
 *Neighborhood help · UTP Hackathon* &nbsp; `Product & communication` `Winners32`
 
