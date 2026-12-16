@@ -37,6 +37,8 @@ Our team built a menu planning tool for small restaurants in Arequipa. I improve
 
 </details>
 
+<img src='./assets/folio/hairline.svg' width='100%' height='1' alt=''>
+
 <details open>
 <summary><strong>Backus</strong> &nbsp;·&nbsp; <a href="https://github.com/Melissa-1217/backus-abastecimiento" title="Backus — Source code"><picture><img src="./assets/folio/source-inline.svg" alt="Source code" height="16"></picture></a></summary>
 
@@ -46,6 +48,8 @@ For this university project, I implemented order validation and administrative f
 
 </details>
 
+<img src='./assets/folio/hairline.svg' width='100%' height='1' alt=''>
+
 <details open>
 <summary><strong>Una Manito</strong> &nbsp;·&nbsp; <a href="https://una-manito-app.vercel.app/" title="Una Manito — Live demo"><picture><img src="./assets/folio/demo-inline.svg" alt="Live demo" height="16"></picture></a></summary>
 
@@ -54,6 +58,8 @@ For this university project, I implemented order validation and administrative f
 I worked on product and communication with team Winners32. Our app helps neighbors find recommended local services, ask for help and coordinate during emergencies.
 
 </details>
+
+<img src='./assets/folio/hairline.svg' width='100%' height='1' alt=''>
 
 <details open>
 <summary><strong>University Schedule Generator</strong> &nbsp;·&nbsp; <a href="https://github.com/EdwinHYucra/Generacion_de_Horarios" title="University Schedule Generator — Source code"><picture><img src="./assets/folio/source-inline.svg" alt="Source code" height="16"></picture></a></summary>
